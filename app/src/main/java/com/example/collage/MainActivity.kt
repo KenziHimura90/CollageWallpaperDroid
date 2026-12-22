@@ -14,8 +14,8 @@ class MainActivity:AppCompatActivity(){
     startActivity(Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(
      WallpaperManager.EXTRA_LIVE_WALLPAPER_COMPONENT,ComponentName(this@MainActivity,CollageWallpaperService::class.java)))}}
   root.addView(btn,FrameLayout.LayoutParams(-2,-2,Gravity.CENTER))
-  val gear=ImageButton(this).apply{setImageResource(android.R.drawable.ic_menu_preferences);setBackgroundColor(0)
+  val gear=ImageButton(this).apply{setImageResource(R.drawable.ic_gear);setBackgroundColor(0);setPadding(24,24,24,24);contentDescription="Настройки"
    setOnClickListener{startActivity(Intent(this@MainActivity,SettingsActivity::class.java))}}
-  root.addView(gear,FrameLayout.LayoutParams(140,140,Gravity.TOP or Gravity.END).apply{setMargins(0,60,20,0)})
+  root.addView(gear,FrameLayout.LayoutParams(150,150,Gravity.TOP or Gravity.END).apply{setMargins(0,60,20,0)})
   setContentView(root)}
 }
